@@ -9,7 +9,7 @@ Summary:	A sound editor for KDE
 Name:		kwave
 Version:	26.08.3
 Release:	1
-License:	GPLv2+
+License:	GPL-2.0-or-later
 Group:		Sound
 Url:		https://kwave.sourceforge.net/
 Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/%{name}-%{version}.tar.xz
@@ -82,10 +82,10 @@ with a complete zoom- and scroll capability.
 %doc CHANGES TODO
 %{_bindir}/%{name}
 %{_datadir}/%{name}
-%{_datadir}/applications/org.kde.kwave.desktop
-%{_datadir}/metainfo/org.kde.kwave.appdata.xml
-%{_datadir}/icons/*/*/*/org.kde.kwave.*
-%{_qtdir}/plugins/kwave
+%{_datadir}/applications/org.kde.%{name}.desktop
+%{_datadir}/metainfo/org.kde.%{name}.appdata.xml
+%{_datadir}/icons/*/*/*/org.kde.%{name}.*
+%{_qtdir}/plugins/%{name}
 # Those are really internal libraries that can't be used by anything else.
 # They also aren't optional. There's no point in splitting them into lib
 # packages.
