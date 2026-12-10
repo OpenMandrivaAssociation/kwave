@@ -7,7 +7,7 @@
 
 Summary:	A sound editor for KDE
 Name:		kwave
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL-2.0-or-later
 Group:		Sound
