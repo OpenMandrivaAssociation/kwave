@@ -81,7 +81,7 @@ transform the wave-file in several ways and presents a graphical view
 with a complete zoom- and scroll capability.
 
 %files -f %{name}.lang
-%doc CHANGES TODO
+%doc CHANGES
 %{_bindir}/%{name}
 %{_datadir}/%{name}
 %{_datadir}/applications/org.kde.%{name}.desktop
