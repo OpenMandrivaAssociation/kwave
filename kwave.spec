@@ -52,6 +52,7 @@ BuildRequires:	pkgconfig(fftw3)
 BuildRequires:	pkgconfig(flac++)
 BuildRequires:	pkgconfig(libpulse)
 BuildRequires:	pkgconfig(mad)
+BuildRequires:	pkgconfig(taglib) >= 2.0
 BuildRequires:	pkgconfig(opus)
 BuildRequires:	pkgconfig(samplerate)
 BuildRequires:	pkgconfig(vorbis)
